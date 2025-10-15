@@ -1,0 +1,5 @@
+a,b,c=input("enter the number: ").split()
+print("a= ",a)
+print("b= ",b)
+print("c= ",c)
+print("result:",a+b+c)
